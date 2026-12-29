@@ -1,16 +1,18 @@
-# Exercício 1 — Séries temporais macroeconómicas
+# Trabalho Prático 4 — Laboratório de Programação
 
-Aplicação de análise do PIB e das componentes da despesa em Portugal, com interface gráfica em Tkinter.
+Licenciatura em Informática e Economia dos Dados (LIED) — ISEL  
+Ano letivo: 2026/2027  
+Autores: Gabriel Matias e Manuel Cunha  
+Linguagem: Python | IDE: Visual Studio Code
 
-## Objetivos
+## Exercícios
 
-- Importar dados em CSV disponibilizados pelo Banco de Portugal (BPstat).
-- Apresentar indicadores estatísticos (média, mínimo e máximo).
-- Representar a evolução temporal e a distribuição dos valores através de gráficos.
-- Exportar os resultados da análise para um ficheiro de texto.
+| Exercício | Descrição | Documentação |
+| --- | --- | --- |
+| 1 — Séries Temporais Macroeconómicas | Aplicação gráfica para análise estatística e visualização de indicadores macroeconómicos portugueses. | [README](Exercicio_1_Series_Temporais/README.md) |
 
-## Fonte dos dados
+## Execução
 
-[Banco de Portugal — BPstat](https://bpstat.bportugal.pt/dominios/11)
+É necessário ter o Python 3 instalado.
 
-Exercício em desenvolvimento.
+Cada exercício contém um ficheiro README com as respetivas instruções de execução, bibliotecas utilizadas e descrição das funcionalidades.
